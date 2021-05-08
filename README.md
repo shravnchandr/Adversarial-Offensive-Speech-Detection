@@ -15,5 +15,5 @@ changes to dataset -
 Latest Update - 
 
   Variations of data while training and validating -
-   * modified/adversarial training data & unmodified/original testing data
-   * unmodified/original training data & modified/adversarial testing data
+   * mu - modified/adversarial training data & unmodified/original testing data
+   * um - unmodified/original training data & modified/adversarial testing data
