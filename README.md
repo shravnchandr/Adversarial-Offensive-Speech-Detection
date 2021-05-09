@@ -11,9 +11,3 @@ changes to dataset -
    * stopwords removed
    * all the sentences in lower case
 
-
-Latest Update - 
-
-  Variations of data while training and validating -
-   * mu - modified/adversarial training data & unmodified/original testing data
-   * um - unmodified/original training data & modified/adversarial testing data
